@@ -265,10 +265,9 @@ body {
     }
 
     .slider {
-        height: 400px;
-        width: 400px;
-
-        margin: 0 auto;
+        height: 42vh;
+        width: 70vw;
+        margin-left: 8vw;
     }
 
     .carousel {
